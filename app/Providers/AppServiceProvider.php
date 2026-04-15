@@ -3,7 +3,7 @@
 namespace App\Providers;
 
 use App\Interfaces\ImageStorage;
-use App\Utils\ImageLocalStorage; // ← Utils, no Services
+use App\Utils\ImageLocalStorage; 
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
